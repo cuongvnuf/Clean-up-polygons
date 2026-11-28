@@ -30,7 +30,7 @@ Under the stringent requirements of the **European Union Deforestation Regulatio
 
 ---
 
-##  BREAKTHROUGH FEATURES IN VERSION v3.0
+##  IN THIS VERSSION
 
 1. **Multi-Pass Convergence Loop:** Automatically resolves complex, chained overlaps (e.g., $A \rightarrow B \rightarrow C$) through up to 5 consecutive convergence iterations, bringing the overlapping area down to **exactly 0.0000 ha**. 2. **Winner Buffered Difference:** Employs boundary trimming with a differential safety buffer ($1\text{ mm} \rightarrow 4\text{ mm}$), effectively eliminating "sliver" artifacts (down to $10^{-11}\text{ m}$ scale) and preventing re-emergence of overlaps during coordinate system transformations (UTM $\leftrightarrow$ WGS84).
 3. **Smart Hole Protection:** Automatically seals minor gaps/voids ($< 10\text{ m}^2$) created during boundary trimming, while strictly preserving valid internal voids—such as plots belonging to other landholders situated entirely within the boundary.
