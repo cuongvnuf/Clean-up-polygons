@@ -1,0 +1,22 @@
+[general]
+name=Cleaner polygons for EUDR
+qgisMinimumVersion=3.22
+qgisMaximumVersion=4.99
+supportsQt6=True
+description=Công cụ GIS làm sạch và chuẩn hóa dữ liệu polygon vùng trồng đáp ứng tiêu chuẩn EUDR (Khử triệt để Overlap, Duplicate, Multipart về Single Polygon chuẩn 0 lỗi hình học).
+version=3.0.0
+author=Nguyen Trong Cuong - cuongnt@vnuf.edu.vn | Công cụ được tài trợ bởi tổ chức Forest Trends
+email=cuongnt@vnuf.edu.vn
+
+about=Công cụ được tài trợ bởi tổ chức Forest Trends | Tác giả (Author): Nguyen Trong Cuong - cuongnt@vnuf.edu.vn. Cleaner polygons for EUDR là plugin chuyên dụng chạy trên QGIS 3 & QGIS 4 hỗ trợ cán bộ GIS kiểm tra hậu kiểm, lọc trùng lặp (Duplicate), xử lý chồng đè (Overlaps) với 7 chiến lược thông minh (bao gồm cả triệt tiêu hoàn toàn chồng đè bằng Hội tụ đa vòng và chế độ cắt tỉa có ngưỡng cận trên để giữ lại các lô chồng đè lớn phục vụ kiểm tra thủ công), khử toàn bộ MultiPolygon về Single Polygon chuẩn, xóa đỉnh trùng lặp và lỗ thủng khe hở đạt chuẩn 0 lỗi trên cả GEOS và QGIS Internal Validator, chuẩn hóa năm trồng phục vụ truy xuất nguồn gốc EUDR.
+
+tracker=https://github.com/cuongvnuf/Cleaner-polygons-for-EUDR/issues
+repository=https://github.com/cuongvnuf/Cleaner-polygons-for-EUDR
+hasProcessingProvider=no
+tags=eudr,polygon,topology,duplicate,overlap,clean,singlepart,valid,agriculture,coffee
+homepage=https://github.com/cuongvnuf/Cleaner-polygons-for-EUDR
+category=Vector
+icon=icon.svg
+experimental=False
+deprecated=False
+server=False

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1B5E20"/>
+      <stop offset="100%" stop-color="#2E7D32"/>
+    </linearGradient>
+    <linearGradient id="poly1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A5D6A7"/>
+      <stop offset="100%" stop-color="#66BB6A"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="url(#bg)"/>
+  <!-- Clean polygon parcels -->
+  <polygon points="12,18 34,12 38,32 16,38" fill="url(#poly1)" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="34,12 52,18 48,40 38,32" fill="#81C784" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="16,38 38,32 48,40 30,52 14,48" fill="#4CAF50" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Checkmark badge -->
+  <circle cx="48" cy="48" r="12" fill="#FFB300" stroke="#FFFFFF" stroke-width="2"/>
+  <polyline points="42,48 46.5,52.5 54.5,43.5" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
