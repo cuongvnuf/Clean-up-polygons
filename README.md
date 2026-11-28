@@ -11,7 +11,6 @@
 > <div align="center">
 >
 > ### **TOOL SPONSORED BY FOREST TRENDS** 🌟
-> *(Project: Management & Standardization of Coffee Farm/Plot Data — Son La Province)*
 > **Author:** **Nguyen Trong Cuong** — Email: [cuongnt@vnuf.edu.vn](mailto:cuongnt@vnuf.edu.vn)
 > *Vietnam National University of Forestry (VNUF)*
 >
